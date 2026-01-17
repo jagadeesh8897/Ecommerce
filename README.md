@@ -94,13 +94,6 @@ cd ../admin
 npm install
 npm run dev
 ```
-## 🎯 Access the App
-
-- **Frontend:** http://localhost:5173  
-- **Admin Panel:** http://localhost:5174  
-- **Backend API:** http://localhost:4000  
-
----
 
 ## 📁 Project Structure
 
